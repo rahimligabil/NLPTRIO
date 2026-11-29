@@ -54,7 +54,6 @@ python NLPTRIO_experiments.py --phase pilot --fold 0 --seeds 42 --conditions sta
 This experiment requires GPU-capable PyTorch for reasonable training time. It writes `berturk_runs.json` and does **not** write `berturk_predictions.csv`, because test prediction is deliberately disabled for pilot runs. For a full final test evaluation, use the script's `--phase full` after the agreed experimental protocol is fixed.
 
 ## Reproduce the slide figures (optional)
-
 ```bash
 python NLPTRIO_build_submission.py --results nlptrio_results --output Team13_MidProject.pptx
 ```
