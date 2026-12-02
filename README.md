@@ -2,7 +2,7 @@
 
 **CSE 484 · Fall 2026 · Team 13 — Mid-project (November 2026)**
 
-This research project investigates whether replacing potentially euphemistic terms (PETs) with a single `[MASK]` token in **30% of fine-tuning sentences** helps BERTurk generalize to **PETs not observed in training**. A small exploratory extension (*ambiguity-aware masking*) prioritizes masking PET groups observed with both literal and euphemistic labels in the training split.
+This research project investigates whether replacing potentially euphemistic terms (PETs) with a single `[MASK]` token in **30% of fine-tuning sentences** help BERTurk generalize to **PETs not observed in training**. A small exploratory extension (*ambiguity-aware masking*) prioritizes masking PET groups observed with both literal and euphemistic labels in the training split.
 
 The project retains the proposal's main question: **Does 30% uniform target masking improve PET-held-out macro-F1 relative to standard BERTurk fine-tuning?** A positive result requires a pre-specified practical gain of **at least 0.02 macro-F1** and a **paired 95% PET-cluster bootstrap interval excluding zero** in the final controlled comparison. The current one-fold pilot is *not* sufficient to establish that claim.
 
